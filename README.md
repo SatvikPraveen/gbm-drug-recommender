@@ -276,4 +276,6 @@ resources it depends on:
 GDSC data are provided for academic, non-commercial use; the derived tables
 here carry the same terms. Code is released under the [MIT License](LICENSE).
 
+If this was useful, a star helps others find it.
+
 <p align="center"><sub>Maintained by Satvik Praveen · Contributions welcome — see <a href="CONTRIBUTING.md">CONTRIBUTING.md</a></sub></p>
